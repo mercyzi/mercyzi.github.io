@@ -33,7 +33,7 @@ My research mainly focuses on Human-AI Collaboration.
 
 ### First Author
 
-1. **<u>Xuehan Zhao</u>**, Minhui Zhang, Jiaqi Liu\*, and Zhiwen Yu\*. CalibHAI: Uncertainty-Enhanced Human-AI Aggregation with Adaptive Calibration, The 41st AAAI Conference on Artificial Intelligence (AAAI), 2027. (CORE-A\*, CCF-A)[Paper](https://arxiv.org/abs/2612.10274)
+1. **<u>Xuehan Zhao</u>**, Minhui Zhang, Jiaqi Liu\*, and Zhiwen Yu\*. CalibHAI: Uncertainty-Enhanced Human-AI Aggregation with Adaptive Calibration, The 41st AAAI Conference on Artificial Intelligence (AAAI), 2027. (CORE-A\*, CCF-A) [Paper](https://arxiv.org/abs/2612.10274)
 
 2. **<u>Xuehan Zhao</u>**, Jiaqi Liu\*, Xin Zhang, Zhiwen Yu, and Bin Guo. ActiveHAI: Active Collection based Human-AI Diagnosis with Limited Expert Predictions, The 34th International Joint Conference on Artificial Intelligence (IJCAI), 2025. (CORE-A\*, CCF-A) [Paper](https://www.ijcai.org/proceedings/2025/477)
    
